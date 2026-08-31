@@ -1,64 +1,40 @@
----
-title: "Hermes Agent Support | School of Freelancing"
-author: "Karim (Masum)"
-date: 2026-08-28
-description: "Expert Hermes Agent Support: setup, persistent memory configuration, self-improving skills, and multi-platform messaging integration. 24-hour support included."
----
+# Hermes Agent Setup
 
-# Hermes Agent Support | School of Freelancing
+Landing page for School of Freelancing's Hermes Agent Setup client service.
 
-Want to learn this yourself instead of hiring us? [**Check out Hermes Agent
-Training**](/freelancing-training/hermes-agent-training/) .
+**Live URL:** https://schooloffreelancing.com/client-support/hermes-agent-setup/
 
-[TOC]
+## Overview
 
-## What Is Hermes Agent Support?
-
-Hermes Agent Support is School of Freelancing's done-for-you service for a
-Hermes Agent — an AI agent deployment built around persistent memory,
-self-improving skills, and multi-platform messaging integration. An experienced
-specialist handles deployment, persistent memory configuration, self-improving
-skills tuning, and multi-platform messaging connections remotely, so businesses
-and individuals running a Hermes Agent don't need to hire a full-time AI
-engineer.
-
-## Key Takeaways
-
-- **Format:** Remote, worldwide delivery
-- **Turnaround:** 72 engineering hours over 3 days
-- **Price:** $350 USD flat rate
-- **Covers:** Persistent memory setup, self-improving skills tuning, multi-platform messaging integration, remote troubleshooting
-- **Best for:** Businesses and individuals running Hermes Agent who need deployment, persistent memory, self-improving skills, or messaging integration help without hiring a full-time AI engineer
-
-## Hermes Agent Support at a Glance
+Hire Hermes Agent production setup support for task automation, chat workflows, code and remote messaging control.
 
 | Aspect | Detail |
-| --- | --- |
-| Price | $350 USD flat rate |
-| Turnaround | 72 engineering hours / 3 days |
-| Delivery | Remote, worldwide |
-| What you provide | Remote access to your Hermes Agent deployment (SSH or your preferred remote-access tool) |
-| Support window | 24-hour post-installation support included |
+|---|---|
+| Turnaround | 2 Business Days (Fully Tested) |
+| Price | $199 (One-Time Fixed Investment) |
+| Format | Live Remote Support, Worldwide |
+| Covers | Task automation, chat workflows, code control, and remote messaging control |
+| Best for | Individuals, teams, and businesses requiring production Hermes Agent setup or ongoing automation support without a full-time hire |
+| Client provides | Team access to server/VPS and messaging platform credentials, plus any existing automation workflows ready for production deployment |
 
-## What's Included
+## Page Structure
 
-- Fast issue resolution from an experienced Hermes Agent specialist
-- Secure remote assistance over SSH or your preferred remote-access tool
-- Setup and configuration of persistent memory so the agent retains context across sessions
-- Tuning of self-improving skills so the agent adapts and gets better over time
-- Multi-platform messaging integration so the agent can operate across your chosen channels
-- Cost-effective, scoped engagements — no long-term contract required
-- 24-hour post-installation support window after delivery
+- `index.html` — single-file static page (navbar, hero, overview card, key takeaways table, FAQ, CTA banner, footer)
+- Schema.org JSON-LD (`@graph`): `WebPage`, `BreadcrumbList`, `Service`, `FAQPage`
+- Styling via shared `/assets/css/style.css`; page-scoped overrides in an inline `<style>` block
+- Analytics: GTM, gtag.js, Microsoft Clarity
 
-## Who This Is For
+## FAQ
 
-Businesses and individuals running Hermes Agent who need help with deployment,
-persistent memory configuration, self-improving
-skills tuning, or multi-platform messaging connections, without hiring a
-full-time AI engineer.
+- **Can you start immediately?** Yes, in most cases as soon as requirements are confirmed.
+- **Do you provide remote support?** Yes, secure remote support for Hermes Agent deployments, task automation, and remote messaging control worldwide.
+- **Is there post-installation support?** Yes, tailored to the specific deployment or service received.
 
-## Frequently Asked Questions
+## Contact / CTA
 
-## Need Hermes Agent Support?
+- Get Started: https://wa.me/8801748973769
+- Support Docs (this repo): https://github.com/SchoolOfFreelancing/Hermes-Agent-Setup.git
 
-Book a free 15-minute consultation to scope your project.
+## Maintainer
+
+School of Freelancing — Karim (Masum), Government-Verified Freelancer (Bangladesh, ID: F126196700864)
