@@ -17,13 +17,6 @@ Hire Hermes Agent production setup support for task automation, chat workflows, 
 | Best for | Individuals, teams, and businesses requiring production Hermes Agent setup or ongoing automation support without a full-time hire |
 | Client provides | Team access to server/VPS and messaging platform credentials, plus any existing automation workflows ready for production deployment |
 
-## Page Structure
-
-- `index.html` — single-file static page (navbar, hero, overview card, key takeaways table, FAQ, CTA banner, footer)
-- Schema.org JSON-LD (`@graph`): `WebPage`, `BreadcrumbList`, `Service`, `FAQPage`
-- Styling via shared `/assets/css/style.css`; page-scoped overrides in an inline `<style>` block
-- Analytics: GTM, gtag.js, Microsoft Clarity
-
 ## FAQ
 
 - **Can you start immediately?** Yes, in most cases as soon as requirements are confirmed.
